@@ -158,8 +158,15 @@ function otpConfirmation() {
     let result = Number(arrDigits.join(''));
     if (result === accessCode) {
         alert('Access granted!');
+        accessCodeInputs.forEach(input => {
+            input.value = ''
+        });
+        window.location.reload();
     } else {
-        alert('Access denied!');
+        alert('Access denied! Please double check your code.');
+        accessCodeInputs.forEach(input => {
+            input.value = ''
+        });
     }
 }
 
@@ -222,6 +229,7 @@ accessCodeInput1.addEventListener('keyup', (e) => {
     }
 });
 
+// handle OTP confirmation on Enter key
 accessCodeInput6.addEventListener('keyup', (e) => {
     if (e.key === 'Enter') {
         otpConfirmation();

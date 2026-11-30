@@ -235,3 +235,12 @@ accessCodeInput6.addEventListener('keyup', (e) => {
         otpConfirmation();
     }
 });
+
+// clear fields on page reload
+window.addEventListener('load', () => {
+    accessCodeInputs.forEach(input => {
+            input.value = ''
+        });
+
+    input.value = '';
+})

@@ -17,6 +17,7 @@ let accessCodeInput1 = document.getElementById('aci0');
 let accessCodeInput6 = document.getElementById('aci5');
 let count = 30;
 let showCount = document.getElementById('showCount');
+let eyeImage = document.getElementById('eyeImage');
 
 // check password for an upper case character
 function isUpperCase(password) {
@@ -243,4 +244,16 @@ window.addEventListener('load', () => {
         });
 
     input.value = '';
-})
+});
+
+// handle view password
+eyeImage.addEventListener('mousedown', () => {
+    eyeImage.src = "images/hide.png";
+    input.type = 'text';
+});
+
+// handle hide password 
+eyeImage.addEventListener('mouseup', () => {
+    eyeImage.src = "images/view.png";
+    input.type = 'password';
+});

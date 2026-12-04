@@ -23,6 +23,7 @@ section {
     height: 600px;
     background-color: #272757;
     background: radial-gradient(circle, rgba(39, 39, 87, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+    /* background-color: rgb(9, 111, 131); */
     display: flex;
     justify-content: center;
     align-items: center;
@@ -63,6 +64,7 @@ ul li::before {
     align-items: center;
     width: 80%;
     height: 75%;
+    position: relative;
 }
 
 .check-mark {
@@ -79,6 +81,7 @@ ul li::before {
 
 .form>input[type=password],
 .form>input[type=text],
+.password-input,
 button {
     width: 250px;
     height: 45px;
@@ -117,4 +120,22 @@ button:hover {
 #showCount {
     font-size: 22px;
     font-weight: bold;
+}
+
+.password-input {
+    position: relative;
+}
+
+.eye {
+    position: relative;
+    left: -35px;
+    width: 20px;
+    height: auto;
+    margin: 5px;
+}
+
+.view-password {
+    display: flex;
+    align-items: center;
+    margin-left: 26px;
 }
